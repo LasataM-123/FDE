@@ -1,0 +1,2 @@
+python -m Extractor.main
+venv/Scripts/activate
